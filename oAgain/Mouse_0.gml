@@ -1,0 +1,1 @@
+room_goto(Limenis1_Room);
